@@ -1,4 +1,4 @@
-# Candle Experiment
+# Candle Experiment 🕯️
 
 ## Overview
 
